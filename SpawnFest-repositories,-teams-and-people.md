@@ -19,4 +19,4 @@ Since GitHub doesn't have a public Repository/Team/People listing, we made our o
 | [secret_vault](../../secret_vault) | ruos | [yunmikun2](../../../yunmikun2), [hissssst](../../../hissssst) | [secret_vault/languages](https://api.github.com/repos/spawnfest/secret_vault/languages) |
 | [json_native](../../json_native) | Jason | [michalmuskala](../../../michalmuskala) | [json_native/languages](https://api.github.com/repos/spawnfest/json_native/languages) |
 | [melody](../../melody) | melody | [sandeshsoni](../../../sandeshsoni) | [melody/languages](https://api.github.com/repos/spawnfest/melody/languages) |
-| [graphql_smart_cell](../../graphql_smart_cell) | GraphQLiens | [mcrumm](../../../mcrumm), [elbow-jason](../../../elbow-jason) | [graphql_smart_cell/languages](https://api.github.com/repos/spawnfest/graphql_smart_cell/languages) |
+| [graphql_smart_cell](../../graphql_smart_cell) | GraphQLiens | [mcrumm](../../../mcrumm), [elbow-jason](../../../elbow-jason), [billylanchantin](../../../billylanchantin) | [graphql_smart_cell/languages](https://api.github.com/repos/spawnfest/graphql_smart_cell/languages) |
