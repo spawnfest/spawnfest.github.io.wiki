@@ -1,6 +1,15 @@
 Since GitHub doesn't have a public Repository/Team/People listing, we made our own.
 
-## SpawnFest 2022
+## SpawnFest 2023
+
+| Repository | Team | People | Languages |
+| - | - | - | - |
+|   |   |   |   |
+
+## Archive
+
+<details>
+<summary>SpawnFest 2022</summary>
 
 | Repository | Team | People | Languages |
 | - | - | - | - |
@@ -20,3 +29,4 @@ Since GitHub doesn't have a public Repository/Team/People listing, we made our o
 | [json_native](../../json_native) | Jason | [michalmuskala](../../../michalmuskala) | [json_native/languages](https://api.github.com/repos/spawnfest/json_native/languages) |
 | [melody](../../melody) | melody | [sandeshsoni](../../../sandeshsoni) | [melody/languages](https://api.github.com/repos/spawnfest/melody/languages) |
 | [graphql_smart_cell](../../graphql_smart_cell) | GraphQLiens | [mcrumm](../../../mcrumm), [elbow-jason](../../../elbow-jason), [billylanchantin](../../../billylanchantin) | [graphql_smart_cell/languages](https://api.github.com/repos/spawnfest/graphql_smart_cell/languages) |
+</details>
