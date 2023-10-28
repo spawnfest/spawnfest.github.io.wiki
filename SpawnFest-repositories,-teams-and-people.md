@@ -29,7 +29,7 @@ Since GitHub doesn't have a public Repository/Team/People listing, we made our o
 | [interceptozaurus](https://github.com/spawnfest/interceptozaurus) | [interceptozaurus](https://github.com/orgs/spawnfest/teams/interceptozaurus)           | [stefanchrobot](https://github.com/stefanchrobot)                                                                                                     | \<no code published yet> |
 | [realitycs](https://github.com/spawnfest/realitycs)               | [realytics](https://github.com/orgs/spawnfest/teams/realytics)                         | [sandeshsoni](https://github.com/sandeshsoni), [TheSilverNimbus](https://github.com/TheSilverNimbus), [nikhilmore54](https://github.com/nikhilmore54) | \<no code published yet> |
 | [wfnet1](https://github.com/spawnfest/wfnet1)                     | [fyrlang](https://github.com/orgs/spawnfest/teams/fyrlang)                             | [fredyouhanaie](https://github.com/fredyouhanaie)                                                                                                     | Erlang |
-| [latch](https://github.com/spawnfest/latch)                       | [etaoin shrdlu](https://github.com/orgs/spawnfest/teams/etaoin-shrdlu)                 | [hkrutzer](https://github.com/hkrutzer)                                                                                                               | \<no code published yet> |
+| [latch](https://github.com/spawnfest/latch)                       | [etaoin shrdlu](https://github.com/orgs/spawnfest/teams/etaoin-shrdlu)                 | [hkrutzer](https://github.com/hkrutzer)                                                                                                               | Elixir |
 
 ## Archive
 
